@@ -1,0 +1,12 @@
+{
+  "preregistration": "dead7f769653fe9a8e4ec492cc03cb1bb6b010df",
+  "locked_utc": "2026-12-20T21:43:30.876322+00:00",
+  "responses.csv": "13f45bbfe5c9502aa761fc83d0104bfe46bb6e1e713163c6eb06829ea0067053",
+  "session_sha256": {
+    "s1.txt": "01da90f1031f715add4d33c334d8824d71826f5f3f564d8e31c2bbcc2b88a567",
+    "s2.txt": "f71977a13b8bce23072188c298c972e7960b3d519b4c2e904dd2876ef23d0497",
+    "s3.txt": "ac32d564bd4dcbafab23b3481344c4f5fbf401ad37496473fbf0f9fb8e4d91b6",
+    "s4.txt": "c37a855c85777560e1a93e2c28046bee76848b6605cb4c6b81b2f465fb7e4761",
+    "s5.txt": "d1ca896310f6de617992aa2c2100b23ab59e780ece4eea1954da5db237ae8f56"
+  }
+}
