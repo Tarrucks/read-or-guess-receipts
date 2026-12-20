@@ -4,6 +4,8 @@
 
 [Project home](https://canairead.org/) · [Two-page brief](Read_or_Guess_Receipts.pdf) · [Prospective plan](https://github.com/Tarrucks/read-or-guess-receipts/commit/dead7f769653fe9a8e4ec492cc03cb1bb6b010df) · [Answer fingerprint before scoring](https://github.com/Tarrucks/read-or-guess-receipts/commit/7943f52d08349d27d493ce0f1138ac08766792ef) · [Evidence and search record](search.md)
 
+**Follow-up study.** [Balanced replication with 448 new images and three machine readers](replication/README.md)
+
 **Try it.** Download [Receipt_Explorer.html](Receipt_Explorer.html) using GitHub's raw file download and open it in a browser. It contains the original images and the answers. Open family 34 to inspect the only wrong amount. The explorer is a public demonstration. Use fresh amounts for future blind tests.
 
 This pilot follows the question behind [Can AI Read?](https://canairead.org/) and the proposed experiment on page 2 of *Quantum Receivers and Screen Privacy*. Can the system follow one digit that changes, and decline to answer when the amount disappears? Earlier word tests and held-out materials are excluded. The input here consists entirely of rendered document images. No physical signal was collected.

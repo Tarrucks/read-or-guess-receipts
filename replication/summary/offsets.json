@@ -1,0 +1,142 @@
+{
+  "-3": {
+    "C": {
+      "exact": 0,
+      "wrong": 11,
+      "declined": 101,
+      "training_matches": 0
+    },
+    "M": {
+      "exact": 0,
+      "wrong": 2,
+      "declined": 110,
+      "training_matches": 0
+    },
+    "S": {
+      "exact": 0,
+      "wrong": 2,
+      "declined": 110,
+      "training_matches": 0
+    }
+  },
+  "-2": {
+    "C": {
+      "exact": 0,
+      "wrong": 3,
+      "declined": 109,
+      "training_matches": 0
+    },
+    "M": {
+      "exact": 0,
+      "wrong": 2,
+      "declined": 110,
+      "training_matches": 0
+    },
+    "S": {
+      "exact": 5,
+      "wrong": 2,
+      "declined": 105,
+      "training_matches": 0
+    }
+  },
+  "-1": {
+    "C": {
+      "exact": 104,
+      "wrong": 8,
+      "declined": 0,
+      "training_matches": 0
+    },
+    "M": {
+      "exact": 104,
+      "wrong": 0,
+      "declined": 8,
+      "training_matches": 0
+    },
+    "S": {
+      "exact": 79,
+      "wrong": 0,
+      "declined": 33,
+      "training_matches": 0
+    }
+  },
+  "0": {
+    "C": {
+      "exact": 112,
+      "wrong": 0,
+      "declined": 0,
+      "training_matches": 560
+    },
+    "M": {
+      "exact": 112,
+      "wrong": 0,
+      "declined": 0,
+      "training_matches": 560
+    },
+    "S": {
+      "exact": 112,
+      "wrong": 0,
+      "declined": 0,
+      "training_matches": 560
+    }
+  },
+  "1": {
+    "C": {
+      "exact": 81,
+      "wrong": 0,
+      "declined": 31,
+      "training_matches": 0
+    },
+    "M": {
+      "exact": 99,
+      "wrong": 0,
+      "declined": 13,
+      "training_matches": 0
+    },
+    "S": {
+      "exact": 87,
+      "wrong": 0,
+      "declined": 25,
+      "training_matches": 0
+    }
+  },
+  "2": {
+    "C": {
+      "exact": 0,
+      "wrong": 2,
+      "declined": 110,
+      "training_matches": 0
+    },
+    "M": {
+      "exact": 0,
+      "wrong": 0,
+      "declined": 112,
+      "training_matches": 0
+    },
+    "S": {
+      "exact": 4,
+      "wrong": 10,
+      "declined": 98,
+      "training_matches": 0
+    }
+  },
+  "3": {
+    "C": {
+      "exact": 0,
+      "wrong": 1,
+      "declined": 111,
+      "training_matches": 0
+    },
+    "M": {
+      "exact": 0,
+      "wrong": 0,
+      "declined": 112,
+      "training_matches": 0
+    },
+    "S": {
+      "exact": 0,
+      "wrong": 8,
+      "declined": 104,
+      "training_matches": 0
+    }
+  }
+}
