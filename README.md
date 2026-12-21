@@ -4,7 +4,9 @@
 
 [Project home](https://canairead.org/) · [Two-page brief](Read_or_Guess_Receipts.pdf) · [Prospective plan](https://github.com/Tarrucks/read-or-guess-receipts/commit/dead7f769653fe9a8e4ec492cc03cb1bb6b010df) · [Answer fingerprint before scoring](https://github.com/Tarrucks/read-or-guess-receipts/commit/7943f52d08349d27d493ce0f1138ac08766792ef) · [Evidence and search record](search.md)
 
-**New in Study 3.** [Why three readings can agree and still be wrong](alignment/README.md) · [Two-page alignment brief](alignment/Read_or_Guess_Alignment.pdf) · [Open challenge](alignment/stress/README.md)
+**New in Study 4.** [What did 830 correct answers miss?](one-or-five/README.md) · [Illustrated results](one-or-five/Read_or_Guess_One_or_Five.pdf) · [All 2,441 images](one-or-five/frames.zip)
+
+**Study 3.** [Why three readings can agree and still be wrong](alignment/README.md) · [Two-page alignment brief](alignment/Read_or_Guess_Alignment.pdf) · [Open challenge](alignment/stress/README.md)
 
 **Study 2.** [Balanced replication with 448 new images and three machine readers](replication/README.md)
 

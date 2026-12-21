@@ -2,7 +2,7 @@
 
 **Read or Guess · Study 3 · 20 December 2026 · Tarruck Bonafield Wheeler**
 
-[Two-page brief](Read_or_Guess_Alignment.pdf) · [Open challenge](stress/README.md) · [Study 2](https://github.com/Tarrucks/read-or-guess-receipts/tree/main/replication) · [Can AI Read?](https://canairead.org/)
+[Study 4](../one-or-five/README.md) · [Two-page brief](Read_or_Guess_Alignment.pdf) · [Open challenge](stress/README.md) · [Study 2](https://github.com/Tarrucks/read-or-guess-receipts/tree/main/replication) · [Can AI Read?](https://canairead.org/)
 
 When we shifted a fictional receipt total two pixels and changed the font, the fixed reader missed all 96 amounts. Checking five nearby positions recovered 60. It also lost correct readings on centered receipts. A follow-up on fresh numbers found that even three matching readings can repeat the same mistake.
 
@@ -25,7 +25,7 @@ The [main plan](https://github.com/Tarrucks/read-or-guess-receipts/blob/1b4f8f00
 | **E · Other font and shift** | **0** | **4** | **92** | **60** | **1** | **35** |
 | F · No complete amount | N/A | 0 | 96 | N/A | 0 | 96 |
 
-**The decision rule passed on E.** We gained 60 exact amounts, lost zero, and missed 36 with both methods. The gain was 62.5 percentage points, two-sided exact McNemar p = 1.7347 × 10⁻¹⁸. With 60 discordant pairs all in one direction, this is twice the probability of 60 same-direction outcomes under the equal-direction null. Wrong answers fell from four to one. The four old errors became refusals. One old refusal became an error. Both rules declined every control. These results meet all four prespecified conditions. They are conditional on these families and the paired test assumptions. Shared fonts, code and layout constrain the inference.
+**The decision rule passed on E.** We gained 60 exact amounts, lost zero, and missed 36 with both methods. The gain was 62.5 percentage points, two-sided exact McNemar p = 1.7347 × 10⁻¹⁸. For 60 discordant pairs, this is twice the null probability that all 60 favor the five-position rule. Wrong answers fell from four to one. The four old errors became refusals. One old refusal became an error. Both rules declined every control. These results meet all four prespecified conditions. They are conditional on these families and the paired test assumptions. Shared fonts, code and layout constrain the inference.
 
 **What it cost.** The five-position rule lost 11 correct answers in A and the same 11 in B. In C it lost 18, gained six and introduced two wrong answers. On E, 24 correct readings and the sole wrong answer came from just one reporting offset. Nineteen E refusals involved conflicting amounts, and 16 had no number at all. A diagnostic given the actual displacement reached 76 exact on E. That diagnostic uses information withheld from the competing rules.
 
