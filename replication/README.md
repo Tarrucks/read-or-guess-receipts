@@ -32,12 +32,18 @@ Every ordered pair of distinct sessions appeared once per severity. Each form co
 - The supervised digit classifier used known 16 × 28 pixel crops and inserted a decimal after the third digit. It was trained on 840 rendered examples of individual digits and calibrated on 240 further examples. An ink-mass rule rejects solid black and white crops. The classifier and assistant each declined all 56 masked fields and all 56 blanks. The outcome cannot establish that their reasons were the same.
 - The three machine systems completed 1,344 readings. They had different information and decision rules. The assistant result is from one vision-language family. No independent outside chatbot or human result is included. Apple Vision failed on a study 1 practice image before collection and contributed no trials.
 
-## Two attempts to disprove the perfect result
+## Three tests of the perfect result
 
 **Identical crops.** All 1,680 numerical digit crops matched training patches exactly. The full amounts were new, but the reader encountered familiar glyphs in a known position. The following checks were added after the planned outcomes. They do not replace the locked results.
 
 1. [Localization check](summary/offsets.json). Moving all five sampling windows 2 pixels right without changing the test pictures reduced strong-blur accuracy to 4/112, with 10 wrong and 98 refusals. At 2 pixels left it was 5/112. The file reports the entire range from −3 to +3.
 2. [Unseen-font check](summary/font_holdout.json). For each layout, remove its typeface from both training and calibration and retrain from scratch. Each fold had 630 training glyphs and 180 calibration glyphs. No evaluated digit crop matched the retained glyph bank byte for byte. Across 336 visible amounts, 129 were correct, five were wrong and 202 were declined. Font exclusion also changes training-set size and the recalculated confidence gate. This stress test cannot isolate a pure font effect.
+
+3. [Same-size replacement](summary/no_center.json). We kept 720 training samples and all 240 calibration samples unchanged. We replaced the 120 centered samples with 120 shifted samples. Both directions gave zero byte matches with any of the 1,680 test crops, which represented 120 distinct glyph patches. Both refits still read all 336 visible totals exactly and declined all 112 controls. [Replacement code](build/no_center.py).
+
+**What this changes.** Exact duplication was present, but it was unnecessary for a perfect score with these familiar fonts and known locations. Similar glyphs, common rendering and fixed spacing remained. The earlier checks do not establish that duplication caused the result. [Study 3](../alignment/README.md) tests new fonts and actual movement of the amount on fresh receipts.
+
+Two details matter for reproducing these scores. Blur settings are nominal values applied to the amount tile. Of the 20 numerical Tesseract outputs on covered fields, nine had three whole-number digits, seven had two and four had one. A numerical answer can therefore be a fragment. The [copy of the response lock](summary/LOCK.sha256) under the summary directory matches the original and gives the scorer its expected path.
 
 ## What can be verified today
 

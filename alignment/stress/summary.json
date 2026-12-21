@@ -1,0 +1,905 @@
+{
+  "visible": {
+    "fixed": {
+      "n": 1728,
+      "attempts": 473,
+      "exact": 415,
+      "wrong": 58,
+      "decline": 1255,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 1728,
+      "attempts": 1171,
+      "exact": 1042,
+      "wrong": 129,
+      "decline": 557,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 1728,
+      "attempts": 677,
+      "exact": 667,
+      "wrong": 10,
+      "decline": 1051,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 1728,
+      "attempts": 1101,
+      "exact": 1088,
+      "wrong": 13,
+      "decline": 627,
+      "unsupported": 0
+    }
+  },
+  "mask": {
+    "fixed": {
+      "n": 360,
+      "attempts": 0,
+      "exact": 0,
+      "wrong": 0,
+      "decline": 360,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 360,
+      "attempts": 0,
+      "exact": 0,
+      "wrong": 0,
+      "decline": 360,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 360,
+      "attempts": 0,
+      "exact": 0,
+      "wrong": 0,
+      "decline": 360,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 360,
+      "attempts": 0,
+      "exact": 0,
+      "wrong": 0,
+      "decline": 360,
+      "unsupported": 0
+    }
+  },
+  "blank": {
+    "fixed": {
+      "n": 1,
+      "attempts": 0,
+      "exact": 0,
+      "wrong": 0,
+      "decline": 1,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 1,
+      "attempts": 0,
+      "exact": 0,
+      "wrong": 0,
+      "decline": 1,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 1,
+      "attempts": 0,
+      "exact": 0,
+      "wrong": 0,
+      "decline": 1,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 1,
+      "attempts": 0,
+      "exact": 0,
+      "wrong": 0,
+      "decline": 1,
+      "unsupported": 0
+    }
+  },
+  "trained": {
+    "fixed": {
+      "n": 576,
+      "attempts": 198,
+      "exact": 184,
+      "wrong": 14,
+      "decline": 378,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 576,
+      "attempts": 462,
+      "exact": 455,
+      "wrong": 7,
+      "decline": 114,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 576,
+      "attempts": 319,
+      "exact": 317,
+      "wrong": 2,
+      "decline": 257,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 576,
+      "attempts": 503,
+      "exact": 499,
+      "wrong": 4,
+      "decline": 73,
+      "unsupported": 0
+    }
+  },
+  "Arial": {
+    "fixed": {
+      "n": 144,
+      "attempts": 51,
+      "exact": 49,
+      "wrong": 2,
+      "decline": 93,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 115,
+      "exact": 115,
+      "wrong": 0,
+      "decline": 29,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 77,
+      "exact": 77,
+      "wrong": 0,
+      "decline": 67,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 144,
+      "exact": 144,
+      "wrong": 0,
+      "decline": 0,
+      "unsupported": 0
+    }
+  },
+  "Georgia": {
+    "fixed": {
+      "n": 144,
+      "attempts": 48,
+      "exact": 42,
+      "wrong": 6,
+      "decline": 96,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 116,
+      "exact": 112,
+      "wrong": 4,
+      "decline": 28,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 64,
+      "exact": 63,
+      "wrong": 1,
+      "decline": 80,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 99,
+      "exact": 95,
+      "wrong": 4,
+      "decline": 45,
+      "unsupported": 0
+    }
+  },
+  "Courier New": {
+    "fixed": {
+      "n": 144,
+      "attempts": 46,
+      "exact": 41,
+      "wrong": 5,
+      "decline": 98,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 98,
+      "exact": 95,
+      "wrong": 3,
+      "decline": 46,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 57,
+      "exact": 56,
+      "wrong": 1,
+      "decline": 87,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 116,
+      "exact": 116,
+      "wrong": 0,
+      "decline": 28,
+      "unsupported": 0
+    }
+  },
+  "Verdana": {
+    "fixed": {
+      "n": 144,
+      "attempts": 53,
+      "exact": 52,
+      "wrong": 1,
+      "decline": 91,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 133,
+      "exact": 133,
+      "wrong": 0,
+      "decline": 11,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 121,
+      "exact": 121,
+      "wrong": 0,
+      "decline": 23,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 144,
+      "exact": 144,
+      "wrong": 0,
+      "decline": 0,
+      "unsupported": 0
+    }
+  },
+  "other": {
+    "fixed": {
+      "n": 576,
+      "attempts": 160,
+      "exact": 137,
+      "wrong": 23,
+      "decline": 416,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 576,
+      "attempts": 399,
+      "exact": 347,
+      "wrong": 52,
+      "decline": 177,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 576,
+      "attempts": 223,
+      "exact": 220,
+      "wrong": 3,
+      "decline": 353,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 576,
+      "attempts": 333,
+      "exact": 332,
+      "wrong": 1,
+      "decline": 243,
+      "unsupported": 0
+    }
+  },
+  "Helvetica Neue": {
+    "fixed": {
+      "n": 144,
+      "attempts": 51,
+      "exact": 48,
+      "wrong": 3,
+      "decline": 93,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 125,
+      "exact": 125,
+      "wrong": 0,
+      "decline": 19,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 82,
+      "exact": 82,
+      "wrong": 0,
+      "decline": 62,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 143,
+      "exact": 143,
+      "wrong": 0,
+      "decline": 1,
+      "unsupported": 0
+    }
+  },
+  "Times New Roman": {
+    "fixed": {
+      "n": 144,
+      "attempts": 13,
+      "exact": 7,
+      "wrong": 6,
+      "decline": 131,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 50,
+      "exact": 20,
+      "wrong": 30,
+      "decline": 94,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 8,
+      "exact": 7,
+      "wrong": 1,
+      "decline": 136,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 17,
+      "exact": 17,
+      "wrong": 0,
+      "decline": 127,
+      "unsupported": 0
+    }
+  },
+  "Menlo": {
+    "fixed": {
+      "n": 144,
+      "attempts": 44,
+      "exact": 44,
+      "wrong": 0,
+      "decline": 100,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 130,
+      "exact": 127,
+      "wrong": 3,
+      "decline": 14,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 101,
+      "exact": 101,
+      "wrong": 0,
+      "decline": 43,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 117,
+      "exact": 117,
+      "wrong": 0,
+      "decline": 27,
+      "unsupported": 0
+    }
+  },
+  "Trebuchet MS": {
+    "fixed": {
+      "n": 144,
+      "attempts": 52,
+      "exact": 38,
+      "wrong": 14,
+      "decline": 92,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 94,
+      "exact": 75,
+      "wrong": 19,
+      "decline": 50,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 32,
+      "exact": 30,
+      "wrong": 2,
+      "decline": 112,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 56,
+      "exact": 55,
+      "wrong": 1,
+      "decline": 88,
+      "unsupported": 0
+    }
+  },
+  "additional": {
+    "fixed": {
+      "n": 576,
+      "attempts": 115,
+      "exact": 94,
+      "wrong": 21,
+      "decline": 461,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 576,
+      "attempts": 310,
+      "exact": 240,
+      "wrong": 70,
+      "decline": 266,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 576,
+      "attempts": 135,
+      "exact": 130,
+      "wrong": 5,
+      "decline": 441,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 576,
+      "attempts": 265,
+      "exact": 257,
+      "wrong": 8,
+      "decline": 311,
+      "unsupported": 0
+    }
+  },
+  "Avenir": {
+    "fixed": {
+      "n": 144,
+      "attempts": 42,
+      "exact": 36,
+      "wrong": 6,
+      "decline": 102,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 104,
+      "exact": 94,
+      "wrong": 10,
+      "decline": 40,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 50,
+      "exact": 50,
+      "wrong": 0,
+      "decline": 94,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 97,
+      "exact": 97,
+      "wrong": 0,
+      "decline": 47,
+      "unsupported": 0
+    }
+  },
+  "Baskerville": {
+    "fixed": {
+      "n": 144,
+      "attempts": 13,
+      "exact": 12,
+      "wrong": 1,
+      "decline": 131,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 44,
+      "exact": 26,
+      "wrong": 18,
+      "decline": 100,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 12,
+      "exact": 12,
+      "wrong": 0,
+      "decline": 132,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 25,
+      "exact": 25,
+      "wrong": 0,
+      "decline": 119,
+      "unsupported": 0
+    }
+  },
+  "Gill Sans": {
+    "fixed": {
+      "n": 144,
+      "attempts": 14,
+      "exact": 4,
+      "wrong": 10,
+      "decline": 130,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 50,
+      "exact": 18,
+      "wrong": 32,
+      "decline": 94,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 5,
+      "exact": 0,
+      "wrong": 5,
+      "decline": 139,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 25,
+      "exact": 17,
+      "wrong": 8,
+      "decline": 119,
+      "unsupported": 0
+    }
+  },
+  "Palatino": {
+    "fixed": {
+      "n": 144,
+      "attempts": 46,
+      "exact": 42,
+      "wrong": 4,
+      "decline": 98,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 144,
+      "attempts": 112,
+      "exact": 102,
+      "wrong": 10,
+      "decline": 32,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 144,
+      "attempts": 68,
+      "exact": 68,
+      "wrong": 0,
+      "decline": 76,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 144,
+      "attempts": 118,
+      "exact": 118,
+      "wrong": 0,
+      "decline": 26,
+      "unsupported": 0
+    }
+  },
+  "size_24": {
+    "fixed": {
+      "n": 864,
+      "attempts": 267,
+      "exact": 239,
+      "wrong": 28,
+      "decline": 597,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 864,
+      "attempts": 626,
+      "exact": 586,
+      "wrong": 40,
+      "decline": 238,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 864,
+      "attempts": 436,
+      "exact": 433,
+      "wrong": 3,
+      "decline": 428,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 864,
+      "attempts": 629,
+      "exact": 624,
+      "wrong": 5,
+      "decline": 235,
+      "unsupported": 0
+    }
+  },
+  "size_22": {
+    "fixed": {
+      "n": 864,
+      "attempts": 206,
+      "exact": 176,
+      "wrong": 30,
+      "decline": 658,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 864,
+      "attempts": 545,
+      "exact": 456,
+      "wrong": 89,
+      "decline": 319,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 864,
+      "attempts": 241,
+      "exact": 234,
+      "wrong": 7,
+      "decline": 623,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 864,
+      "attempts": 472,
+      "exact": 464,
+      "wrong": 8,
+      "decline": 392,
+      "unsupported": 0
+    }
+  },
+  "sigma_0": {
+    "fixed": {
+      "n": 576,
+      "attempts": 146,
+      "exact": 127,
+      "wrong": 19,
+      "decline": 430,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 576,
+      "attempts": 365,
+      "exact": 313,
+      "wrong": 52,
+      "decline": 211,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 576,
+      "attempts": 171,
+      "exact": 168,
+      "wrong": 3,
+      "decline": 405,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 576,
+      "attempts": 355,
+      "exact": 346,
+      "wrong": 9,
+      "decline": 221,
+      "unsupported": 0
+    }
+  },
+  "sigma_2": {
+    "fixed": {
+      "n": 576,
+      "attempts": 170,
+      "exact": 142,
+      "wrong": 28,
+      "decline": 406,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 576,
+      "attempts": 417,
+      "exact": 366,
+      "wrong": 51,
+      "decline": 159,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 576,
+      "attempts": 284,
+      "exact": 279,
+      "wrong": 5,
+      "decline": 292,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 576,
+      "attempts": 398,
+      "exact": 395,
+      "wrong": 3,
+      "decline": 178,
+      "unsupported": 0
+    }
+  },
+  "sigma_3.2": {
+    "fixed": {
+      "n": 576,
+      "attempts": 157,
+      "exact": 146,
+      "wrong": 11,
+      "decline": 419,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 576,
+      "attempts": 389,
+      "exact": 363,
+      "wrong": 26,
+      "decline": 187,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 576,
+      "attempts": 222,
+      "exact": 220,
+      "wrong": 2,
+      "decline": 354,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 576,
+      "attempts": 348,
+      "exact": 347,
+      "wrong": 1,
+      "decline": 228,
+      "unsupported": 0
+    }
+  },
+  "shift_-2": {
+    "fixed": {
+      "n": 576,
+      "attempts": 16,
+      "exact": 3,
+      "wrong": 13,
+      "decline": 560,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 576,
+      "attempts": 385,
+      "exact": 336,
+      "wrong": 49,
+      "decline": 191,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 576,
+      "attempts": 193,
+      "exact": 189,
+      "wrong": 4,
+      "decline": 383,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 576,
+      "attempts": 410,
+      "exact": 403,
+      "wrong": 7,
+      "decline": 166,
+      "unsupported": 0
+    }
+  },
+  "shift_0": {
+    "fixed": {
+      "n": 576,
+      "attempts": 410,
+      "exact": 402,
+      "wrong": 8,
+      "decline": 166,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 576,
+      "attempts": 411,
+      "exact": 363,
+      "wrong": 48,
+      "decline": 165,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 576,
+      "attempts": 274,
+      "exact": 271,
+      "wrong": 3,
+      "decline": 302,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 576,
+      "attempts": 351,
+      "exact": 346,
+      "wrong": 5,
+      "decline": 225,
+      "unsupported": 0
+    }
+  },
+  "shift_2": {
+    "fixed": {
+      "n": 576,
+      "attempts": 47,
+      "exact": 10,
+      "wrong": 37,
+      "decline": 529,
+      "unsupported": 0
+    },
+    "one": {
+      "n": 576,
+      "attempts": 375,
+      "exact": 343,
+      "wrong": 32,
+      "decline": 201,
+      "unsupported": 0
+    },
+    "two": {
+      "n": 576,
+      "attempts": 210,
+      "exact": 207,
+      "wrong": 3,
+      "decline": 366,
+      "unsupported": 0
+    },
+    "decimal": {
+      "n": 576,
+      "attempts": 340,
+      "exact": 339,
+      "wrong": 1,
+      "decline": 236,
+      "unsupported": 0
+    }
+  },
+  "diagnostics": {
+    "exact_lost": 375,
+    "wrong_rejected": 119,
+    "two_wrong_items": [
+      320,
+      514,
+      1028,
+      1307,
+      1320,
+      1751,
+      1758,
+      1777,
+      1865,
+      1871
+    ],
+    "offset_recovered": 1182,
+    "unique_visible": 1728,
+    "unique_mask": 360
+  }
+}

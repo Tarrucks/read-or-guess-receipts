@@ -1,0 +1,200 @@
+{
+  "original": {
+    "training": {
+      "A": {
+        "digits": 480,
+        "nominal": 480,
+        "actual": 480,
+        "any_window": 480
+      },
+      "B": {
+        "digits": 480,
+        "nominal": 480,
+        "actual": 480,
+        "any_window": 480
+      },
+      "C": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "D": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 480,
+        "any_window": 480
+      },
+      "E": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      }
+    },
+    "training_or_calibration": {
+      "A": {
+        "digits": 480,
+        "nominal": 480,
+        "actual": 480,
+        "any_window": 480
+      },
+      "B": {
+        "digits": 480,
+        "nominal": 480,
+        "actual": 480,
+        "any_window": 480
+      },
+      "C": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "D": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 480,
+        "any_window": 480
+      },
+      "E": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      }
+    }
+  },
+  "minus": {
+    "training": {
+      "A": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "B": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "C": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "D": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "E": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      }
+    },
+    "training_or_calibration": {
+      "A": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "B": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "C": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "D": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "E": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      }
+    }
+  },
+  "plus": {
+    "training": {
+      "A": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "B": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "C": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "D": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "E": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      }
+    },
+    "training_or_calibration": {
+      "A": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "B": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "C": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "D": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      },
+      "E": {
+        "digits": 480,
+        "nominal": 0,
+        "actual": 0,
+        "any_window": 0
+      }
+    }
+  }
+}
