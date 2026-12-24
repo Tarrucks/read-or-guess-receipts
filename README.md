@@ -6,7 +6,7 @@ In one test, two readers agreed on 830 prices. Every one was correct. They also 
 
 Tarruck Bonafield Wheeler · Independent research · 21 December 2026
 
-[Research sources](#research-sources) · [Study 1](#study-1) · [Study 2](replication/README.md) · [Study 3](alignment/README.md) · [Study 4](one-or-five/README.md)
+[Research sources](#research-sources) · [Study 1](#study-1) · [Study 2](replication/README.md) · [Study 3](alignment/README.md) · [Study 4](one-or-five/README.md) · [Study 5](emanations/README.md)
 
 ## Four studies with fictional receipts
 
@@ -20,6 +20,10 @@ Tarruck Bonafield Wheeler · Independent research · 21 December 2026
 **How to read the numbers.** The first two rows score pairs. Both prices must be correct. The last two rows report individual images. Study 4 renders the same 300 pairs with two fonts and two tools. All four studies used machine readers and fictional images. Human performance, real receipts and physical signal collection are outside their scope.
 
 **How many images would need review?** In Study 4, Tesseract alone gave 155 wrong prices and returned no usable amount on 351 images. Requiring agreement eliminated those 155 wrong answers in this test. If a person checked every unanswered image, the workload would rise from 351 to 1,570 checks, an increase of 1,219. For consequential numbers, check the original image and track errors and refusals by group.
+
+## A fifth study with a recorded signal
+
+[Study 5](emanations/README.md) leaves fictional receipts. It uses a public dataset of radio emissions recorded from an HDMI cable by the [deep-tempest](https://github.com/emidan19/deep-tempest) authors, and their released network that restores a screen picture from each recording. We collected no signal ourselves. On 44 screens the network had not seen in training, Tesseract read 42,605 of 75,583 reference words exactly from the restored pictures, read 12,727 wrongly and gave no answer for 20,251. With a much stricter confidence requirement, wrong words remained on 42 of the 44 screens. The reference is the same reader on the original screenshot, and the study covers one network, one reader and one dataset. [Plan](emanations/PLAN.md) · [Results](emanations/summary.json)
 
 ## Study 1
 
