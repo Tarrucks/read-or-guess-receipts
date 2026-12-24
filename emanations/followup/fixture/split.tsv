@@ -1,0 +1,5 @@
+capture_id	screen_id	screen	reference_path	capture_path	reference_sha256	capture_sha256	in_train_or_val
+000	00	s	r	c	x	y	0
+001	00	s	r	c2	x	y	0
+002	01	t	r	c3	x	y	1
+003	01	t	r	c4	x	y	1

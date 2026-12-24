@@ -23,7 +23,7 @@ Tarruck Bonafield Wheeler · Independent research · 21 December 2026
 
 ## A fifth study with a recorded signal
 
-[Study 5](emanations/README.md) leaves fictional receipts. It uses a public dataset of radio emissions recorded from an HDMI cable by the [deep-tempest](https://github.com/emidan19/deep-tempest) authors, and their released network that restores a screen picture from each recording. We collected no signal ourselves. On 44 screens the network had not seen in training, Tesseract read 42,605 of 75,583 reference words exactly from the restored pictures, read 12,727 wrongly and gave no answer for 20,251. With a much stricter confidence requirement, wrong words remained on 42 of the 44 screens. The reference is the same reader on the original screenshot, and the study covers one network, one reader and one dataset. [Plan](emanations/PLAN.md) · [Results](emanations/summary.json)
+[Study 5](emanations/README.md) leaves fictional receipts. It uses a public dataset of electromagnetic emissions recorded from an HDMI cable by the [deep-tempest](https://arxiv.org/abs/2407.09717) authors, and their released network that restores a screen picture from each recording. We collected no signal ourselves. On the main panel of 44 screens, Tesseract at confidence gate 60 read 42,605 of 75,583 word readings exactly, read 12,727 wrongly and gave no answer for 20,251. At gate 90 there were still 5,272 wrong readings, on 42 of the 44 screens. Almost all exact readings (99%) came from pages of conference papers. Desktop and web screens were mostly unreadable. The reference is the same reader on the original screenshot, and the study covers one network, one reader and one dataset. [Plan](emanations/PLAN.md) · [Results](emanations/summary.json) · [Limits](emanations/README.md#limits)
 
 ## Study 1
 
@@ -223,4 +223,4 @@ The [original search record](search.md) preserves the pilot screening decisions.
 
 </details>
 
-[Back to the four studies](#four-studies-with-fictional-receipts)
+[Back to the studies](#four-studies-with-fictional-receipts)

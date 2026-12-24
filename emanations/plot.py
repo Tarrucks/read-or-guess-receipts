@@ -11,9 +11,9 @@ s = json.load(open(os.path.join(HERE, "summary.json")))
 by = s["clean_panel"]["by_gate"]["E"]
 gates = s["rules"]["gates"]
 series = [
-    ("answered_share", "Answered (share of reference words)", "#4c6a92", "o"),
-    ("exact_per_input", "Exact (share of reference words)", "#2e8b57", "s"),
-    ("wrong_per_answer", "Wrong (share of answered words)", "#c0392b", "^"),
+    ("answered_share", "Answered (share of word readings)", "#4c6a92", "o"),
+    ("exact_per_input", "Exact (share of word readings)", "#2e8b57", "s"),
+    ("wrong_per_answer", "Wrong (share of answered readings)", "#c0392b", "^"),
 ]
 fig, ax = plt.subplots(figsize=(7.5, 4.6), dpi=200)
 for key, label, colour, marker in series:
@@ -30,7 +30,7 @@ for side in ("top", "right"):
     ax.spines[side].set_visible(False)
 c = s["clean_panel"]
 ax.set_title(f"Restored pictures, {c['screens']} screens, {c['captures']} captures, "
-             f"{by['0']['inputs']:,} reference words", fontsize=10)
+             f"{by['0']['inputs']:,} word readings", fontsize=10)
 ax.legend(frameon=False, fontsize=8, loc="center left")
 fig.tight_layout()
 fig.savefig(os.path.join(HERE, "gate_sweep.png"), metadata={"Software": None})
