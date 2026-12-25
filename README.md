@@ -6,7 +6,7 @@ In one test, two readers agreed on 830 prices. Every one was correct. They also 
 
 Tarruck Bonafield Wheeler · Independent research · 21 December 2026
 
-[Research sources](#research-sources) · [Study 1](#study-1) · [Study 2](replication/README.md) · [Study 3](alignment/README.md) · [Study 4](one-or-five/README.md)
+[Research sources](#research-sources) · [Study 1](#study-1) · [Study 2](replication/README.md) · [Study 3](alignment/README.md) · [Study 4](one-or-five/README.md) · [Study 5](emanations/README.md)
 
 ## Four studies with fictional receipts
 
@@ -20,6 +20,10 @@ Tarruck Bonafield Wheeler · Independent research · 21 December 2026
 **How to read the numbers.** The first two rows score pairs. Both prices must be correct. The last two rows report individual images. Study 4 renders the same 300 pairs with two fonts and two tools. All four studies used machine readers and fictional images. Human performance, real receipts and physical signal collection are outside their scope.
 
 **How many images would need review?** In Study 4, Tesseract alone gave 155 wrong prices and returned no usable amount on 351 images. Requiring agreement eliminated those 155 wrong answers in this test. If a person checked every unanswered image, the workload would rise from 351 to 1,570 checks, an increase of 1,219. For consequential numbers, check the original image and track errors and refusals by group.
+
+## A fifth study with a recorded signal
+
+[Study 5](emanations/README.md) leaves fictional receipts. It uses a public dataset of electromagnetic emissions recorded from an HDMI cable by the [deep-tempest](https://arxiv.org/abs/2407.09717) authors, and their released network that restores a screen picture from each recording. We collected no signal ourselves. On the main panel of 44 screens, Tesseract at confidence gate 60 read 42,605 of 75,583 word readings exactly, read 12,727 wrongly and gave no answer for 20,251. At gate 90 there were still 5,272 wrong readings, on 42 of the 44 screens. Almost all exact readings (99%) came from pages of conference papers. Desktop and web screens were mostly unreadable. The reference is the same reader on the original screenshot, and the study covers one network, one reader and one dataset. [Plan](emanations/PLAN.md) · [Results](emanations/summary.json) · [Limits](emanations/README.md#limits)
 
 ## Study 1
 
@@ -219,4 +223,4 @@ The [original search record](search.md) preserves the pilot screening decisions.
 
 </details>
 
-[Back to the four studies](#four-studies-with-fictional-receipts)
+[Back to the studies](#four-studies-with-fictional-receipts)

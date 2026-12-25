@@ -1,0 +1,54 @@
+screen_id	screen	real_train	real_val	synthetic_train	synthetic_val	synthetic_test
+00	10484	0	1	1	0	0
+01	12375	0	1	1	0	0
+02	12543	0	1	1	0	0
+03	14578	0	1	0	0	1
+04	14746	0	1	0	0	1
+05	15741	0	1	1	0	0
+06	Chen_RENAS_Reinforced_Evolutionary_Neural_Architecture_Search_CVPR_2019_paper	0	0	1	0	0
+07	Kolesnikov_Revisiting_Self-Supervised_Visual_Representation_Learning_CVPR_2019_paper	0	0	1	0	0
+08	Komarichev_A-CNN_Annularly_Convolutional_Neural_Networks_on_Point_Clouds_CVPR_2019_paper	0	0	1	0	0
+09	Korus_Content_Authentication_for_Neural_Imaging_Pipelines_End-To-End_Optimization_of_Photo_CVPR_2019_paper	0	0	1	0	0
+10	Lan_Modeling_Local_Geometric_Structure_of_3D_Point_Clouds_Using_Geo-CNN_CVPR_2019_paper	0	0	1	0	0
+11	Lan_Robust_Point_Cloud_Based_Reconstruction_of_Large-Scale_Outdoor_Scenes_CVPR_2019_paper	0	0	1	0	0
+12	Lang_PointPillars_Fast_Encoders_for_Object_Detection_From_Point_Clouds_CVPR_2019_paper	0	0	1	0	0
+13	Lange_Combinatorial_Persistency_Criteria_for_Multicut_and_Max-Cut_CVPR_2019_paper	0	0	1	0	0
+14	Lee_Monocular_Depth_Estimation_Using_Relative_Depth_Maps_CVPR_2019_paper	0	0	1	0	0
+15	Li_DFANet_Deep_Feature_Aggregation_for_Real-Time_Semantic_Segmentation_CVPR_2019_paper	0	0	1	0	0
+16	Li_DSFD_Dual_Shot_Face_Detector_CVPR_2019_paper	0	0	1	0	0
+17	Li_Exploiting_Kernel_Sparsity_and_Entropy_for_Interpretable_CNN_Compression_CVPR_2019_paper	0	0	1	0	0
+18	Li_Feedback_Network_for_Image_Super-Resolution_CVPR_2019_paper	0	0	1	0	0
+19	Li_Fully_Quantized_Network_for_Object_Detection_CVPR_2019_paper	0	0	1	0	0
+20	Li_StoryGAN_A_Sequential_Conditional_GAN_for_Story_Visualization_CVPR_2019_paper	0	0	1	0	0
+21	Li_Understanding_the_Disharmony_Between_Dropout_and_Batch_Normalization_by_Variance_CVPR_2019_paper	0	0	1	0	0
+22	Liu_End-To-End_Multi-Task_Learning_With_Attention_CVPR_2019_paper	0	0	1	0	0
+23	Liu_Knowledge_Distillation_via_Instance_Relationship_Graph_CVPR_2019_paper	0	0	1	0	0
+24	Liu_Machine_Vision_Guided_3D_Medical_Image_Compression_for_Efficient_Transmission_CVPR_2019_paper	0	0	1	0	0
+25	Screenshot from 2023-08-29 17-05-37	0	0	1	0	0
+26	Screenshot from 2023-08-29 17-21-30	0	0	1	0	0
+27	Screenshot from 2023-08-29 17-23-09	0	0	1	0	0
+28	Screenshot from 2023-08-29 17-24-23	0	0	1	0	0
+29	Screenshot from 2023-08-29 17-29-43	0	0	1	0	0
+30	Screenshot from 2023-08-29 17-31-29	0	0	1	0	0
+31	Screenshot from 2023-08-29 17-32-08	0	0	1	0	0
+32	Screenshot from 2023-08-29 17-46-11	1	0	1	0	0
+33	Screenshot from 2023-08-29 17-59-49	0	0	1	0	0
+34	Screenshot from 2023-09-04 10-04-20	0	0	0	0	1
+35	Screenshot from 2023-09-04 10-07-30	0	0	0	0	1
+36	Screenshot from 2023-09-04 10-08-09	0	0	0	0	1
+37	Screenshot from 2023-09-04 10-11-20	0	0	0	0	1
+38	Screenshot from 2023-09-04 10-12-12	0	0	0	0	1
+39	Shysheya_Textured_Neural_Avatars_CVPR_2019_paper	0	0	1	0	0
+40	Wang_A_Parametric_Top-View_Representation_of_Complex_Road_Scenes_CVPR_2019_paper	0	0	1	0	0
+41	Wang_A_Robust_Local_Spectral_Descriptor_for_Matching_Non-Rigid_Shapes_With_CVPR_2019_paper	0	0	1	0	0
+42	Wang_Adaptively_Connected_Neural_Networks_CVPR_2019_paper	0	0	1	0	0
+43	Wang_Arbitrary_Shape_Scene_Text_Detection_With_Adaptive_Text_Region_Representation_CVPR_2019_paper	0	0	1	0	0
+44	Wang_Context-Aware_Spatio-Recurrent_Curvilinear_Structure_Segmentation_CVPR_2019_paper	0	0	1	0	0
+45	Wang_Knowing_When_to_Stop_Evaluation_and_Verification_of_Conformity_to_CVPR_2019_paper	0	1	1	0	0
+46	Xu_Spatial-Aware_Graph_Relation_Network_for_Large-Scale_Object_Detection_CVPR_2019_paper	0	1	1	0	0
+47	Yu_Deep_Modular_Co-Attention_Networks_for_Visual_Question_Answering_CVPR_2019_paper	0	0	1	0	0
+48	Yuan_Zoom-In-To-Check_Boosting_Video_Interpolation_via_Instance-Level_Discrimination_CVPR_2019_paper	0	0	1	0	0
+49	Zheng_Looking_for_the_Devil_in_the_Details_Learning_Trilinear_Attention_CVPR_2019_paper	0	0	1	0	0
+50	Zheng_Re-Identification_With_Consistent_Attentive_Siamese_Networks_CVPR_2019_paper	0	0	1	0	0
+51	Zhi_Multispectral_Imaging_for_Fine-Grained_Recognition_of_Powders_on_Complex_Backgrounds_CVPR_2019_paper	0	0	1	0	0
+52	Zhu_Robust_Facial_Landmark_Detection_via_Occlusion-Adaptive_Deep_Networks_CVPR_2019_paper	0	0	1	0	0

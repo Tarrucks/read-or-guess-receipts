@@ -1,0 +1,48 @@
+{
+ "all_300": {
+  "psnr": 15.173,
+  "ssim": 0.7873
+ },
+ "clean_239": {
+  "psnr": 14.659,
+  "ssim": 0.7786
+ },
+ "magnitude_first_recording_gate_60": {
+  "as_registered": {
+   "exact": 14,
+   "wrong": 43,
+   "declined": 12876,
+   "inputs": 12933,
+   "answered": 57,
+   "answered_share": 0.004407,
+   "exact_per_answer": 0.245614,
+   "wrong_per_answer": 0.754386,
+   "exact_per_input": 0.001083,
+   "wrong_per_input": 0.003325
+  },
+  "same_stretch": {
+   "exact": 26,
+   "wrong": 26,
+   "declined": 12881,
+   "inputs": 12933,
+   "answered": 52,
+   "answered_share": 0.004021,
+   "exact_per_answer": 0.5,
+   "wrong_per_answer": 0.5,
+   "exact_per_input": 0.00201,
+   "wrong_per_input": 0.00201
+  },
+  "clipped_stretch": {
+   "exact": 30,
+   "wrong": 27,
+   "declined": 12876,
+   "inputs": 12933,
+   "answered": 57,
+   "answered_share": 0.004407,
+   "exact_per_answer": 0.526316,
+   "wrong_per_answer": 0.473684,
+   "exact_per_input": 0.00232,
+   "wrong_per_input": 0.002088
+  }
+ }
+}
