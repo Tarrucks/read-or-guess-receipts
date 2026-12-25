@@ -1,0 +1,36 @@
+name: Receipt evidence checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify published results for studies 1 through 4
+        run: |
+          python3 -I - <<'PY'
+          import json
+          from pathlib import Path
+
+          def load(path):
+              return json.loads(Path(path).read_text(encoding="utf-8"))
+
+          first = load("results.json")
+          p = first["primary"]
+          assert sum(p[k] for k in ("clear_only", "blur_only", "both", "neither")) == first["all"]["n"] == 48
+          assert first["all"]["clear_pair"] == 48 and first["all"]["blur_pair"] == 26
+          pairs = load("replication/summary/results.json")["Assistant"]["pairs"]["S"]
+          assert sum(pairs.values()) == 56 and pairs["exact+exact"] == 27
+          third = load("alignment/results/summary.json")["primary"]
+          assert (third["n"], third["gained"], third["lost"]) == (96, 60, 0)
+          assert third["change"] == (third["gained"] - third["lost"]) / third["n"]
+          joint = load("one-or-five/summary.json")["overall"]["joint"]
+          assert joint["exact"] + joint["wrong"] == joint["attempts"] == 830
+          assert joint["attempts"] + joint["abstain"] == joint["n"] == 2400
+          assert joint["wrong"] == 0 and joint["abstain"] == 1570
+          print("All four published receipt summaries match their reference counts.")
+          PY
