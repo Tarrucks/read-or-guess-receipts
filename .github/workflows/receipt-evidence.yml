@@ -34,3 +34,21 @@ jobs:
           assert joint["wrong"] == 0 and joint["abstain"] == 1570
           print("All four published receipt summaries match their reference counts.")
           PY
+      - name: Verify study 5 against its plan and lock
+        working-directory: emanations
+        run: |
+          # The files fixed in PLAN.md, except the dataset and weights, which are not stored here.
+          sed -n '/^```text$/,/^```$/p' PLAN.md | grep -E ' (build/[^ ]+|score\.py|split\.tsv)$' > "$RUNNER_TEMP/plan.sha256"
+          test "$(wc -l < "$RUNNER_TEMP/plan.sha256")" -eq 7
+          sha256sum -c "$RUNNER_TEMP/plan.sha256"
+          sha256sum -c LOCK.sha256
+      - name: Recompute study 5
+        working-directory: emanations
+        run: |
+          gzip -dc words.csv.gz > "$RUNNER_TEMP/words.csv"
+          python3 -B score.py
+          python3 -B followup/test_score.py
+          python3 -B followup/checks.py
+          git diff --exit-code -- summary.json followup/checks.json
+          # Compare the table inside the archive: compressed bytes can differ between zlib versions.
+          gzip -dc words.csv.gz | cmp - "$RUNNER_TEMP/words.csv"
